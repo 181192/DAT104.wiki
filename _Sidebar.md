@@ -1,3 +1,5 @@
+### Om repositorien
+ * [Get started](https://github.com/181192/DAT104/wiki/Get-started)
 ### Lab1
   * [Oppgave1 - Hilseapp](https://github.com/181192/DAT104/tree/master/Lab1_Hilseapplikasjon)
 ### Lab2 
